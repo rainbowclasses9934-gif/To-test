@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Knowledge Hub | Rainbow Classes - Version 3</title>
+    <title>Knowledge Hub</title>
     <!-- MathJax for rendering math equations/roots -->
     <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
@@ -160,7 +160,7 @@
             text-shadow: none;
         }
         .banner::before {
-            content: "KNOWLEDGE HUB •  SMART ASSESSMENT";
+            content: "📚 SMART ASSESSMENT";
             position: absolute; left: 26px; top: 25px;
             font-size: .65rem; letter-spacing: 1.6px; font-weight: 800;
             color: rgba(255,255,255,.72);
@@ -368,9 +368,9 @@
         <div class="main-menu-grid">
             <button class="menu-card" onclick="openSection('subjects')"><span class="menu-icon">📚</span><span><strong>Subject</strong><small>Explore available subjects</small></span><span class="menu-arrow">↗</span></button>
             <button class="menu-card" onclick="openSection('tests')"><span class="menu-icon">📝</span><span><strong>Test</strong><small>Practice and take tests</small></span><span class="menu-arrow">↗</span></button>
-            <button class="menu-card" onclick="openDoubtNotes()"><span class="menu-icon">💡</span><span><strong>Doubt &amp; Notes</strong><small>Open your personal doubt space</small></span><span class="menu-arrow">↗</span></button>
+            <button class="menu-card" onclick="openDoubtNotes()"><span class="menu-icon">💡</span><span><strong>Doubt &amp; Notes</strong><small>Save your personal doubt and notes</small></span><span class="menu-arrow">↗</span></button>
             <button class="menu-card" onclick="showUnavailable('Videos')"><span class="menu-icon">▶</span><span><strong>Videos</strong><small>Video lessons and classes</small></span><span class="menu-arrow">↗</span></button>
-            <button class="menu-card" onclick="showUnavailable('Study Material')"><span class="menu-icon">📖</span><span><strong>Study Material</strong><small>Notes and learning resources</small></span><span class="menu-arrow">↗</span></button>
+            <button class="menu-card" onclick="showUnavailable('Study Material')"><span class="menu-icon">📖</span><span><strong>Study Material</strong><small>Notes and learning</small></span><span class="menu-arrow">↗</span></button>
             <button class="menu-card" onclick="showUnavailable('Contact')"><span class="menu-icon">☎</span><span><strong>Contact</strong><small>Get in touch with us</small></span><span class="menu-arrow">↗</span></button>
         </div>
     </div>
@@ -534,7 +534,7 @@
             mode === 'subjects' ? 'Choose Subject' : 'Choose Test Subject';
         document.getElementById('subjects-subtitle').innerText =
             mode === 'subjects'
-            ? 'Explore the subjects available in Rainbow Classes.'
+            ? 'Explore the subjects available in Knowledge Hub 👇.'
             : 'Select a subject to see its available tests.';
         navigate('screen-subjects');
     }
@@ -734,3 +734,5 @@
 
 </body>
 </html>
+
+
